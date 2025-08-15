@@ -1,70 +1,142 @@
-# Getting Started with Create React App
+# Pas de Shoe - Pointe Shoe Recommendation App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, modern React application that helps dancers find their perfect pointe shoes through intelligent tools and personalized recommendations.
+
+## Features
+
+### 🎯 Personalized Recommendations
+- AI-powered shoe suggestions based on user profile
+- Match scores and detailed reasoning
+- Spec breakdowns for each recommendation
+
+### 📏 Size Calculator
+- Comprehensive measurement form
+- Multiple factors considered (street size, foot width, arch height, toe shape)
+- Precise sizing recommendations
+
+### 🔄 Shoe Comparison
+- Side-by-side comparison of different models
+- Detailed specification analysis
+- Visual comparison interface
+
+## Tech Stack
+
+- **React 18** - Frontend framework
+- **Tailwind CSS** - Styling and design system
+- **Lucide React** - Icons
+- **Modern CSS** - Animations and effects
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (version 14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <your-repo-url>
+cd pas-de-shoe
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm start
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+
+## Project Structure
+
+```
+src/
+├── components/           # React components
+│   ├── Header.js        # Navigation header
+│   ├── ToolCard.js      # Tool selection cards
+│   ├── RecommendationCard.js  # Recommendation display
+│   ├── SizeCalculator.js     # Size calculation tool
+│   ├── ShoeComparison.js     # Comparison interface
+│   ├── Footer.js        # Footer component
+│   └── PasDeShoe.js     # Main app component
+├── data/
+│   └── shoeData.js      # Sample data and shoe database
+├── App.js               # Root component
+├── index.js             # Entry point
+└── index.css            # Global styles and Tailwind imports
+```
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - Ejects from Create React App (irreversible)
 
-### `npm start`
+## Customization
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Adding New Shoes
+Edit `src/data/shoeData.js` to add new shoes to the database:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```javascript
+{
+  id: 6,
+  name: "New Shoe Model",
+  brand: "Brand Name",
+  image: "image-url",
+  specs: {
+    width: "Medium",
+    shank: "Strong",
+    vamp: "High",
+    // ... other specs
+  }
+}
+```
 
-### `npm test`
+### Styling
+The app uses Tailwind CSS with a custom rose and purple color scheme. Modify `tailwind.config.js` to customize colors and add new design tokens.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Components
+All components are modular and can be easily customized or extended. The main app state is managed in `PasDeShoe.js`.
 
-### `npm run build`
+## Design Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Responsive Design** - Works on all device sizes
+- **Modern Aesthetics** - Glass morphism and gradient effects
+- **Smooth Animations** - Hover effects and transitions
+- **Professional Layout** - Ballet-inspired color palette
+- **Accessible** - Proper contrast and semantic markup
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Future Enhancements
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- User authentication and profiles
+- Backend integration for recommendations
+- More sophisticated size calculation algorithms
+- User reviews and ratings
+- Shopping cart integration
+- Mobile app version
 
-### `npm run eject`
+## Contributing
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## License
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Acknowledgments
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Ballet community for inspiration and requirements
+- Unsplash for placeholder images
+- Lucide for beautiful icons
+- Tailwind CSS for the utility-first approach
